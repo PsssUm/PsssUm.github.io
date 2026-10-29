@@ -1,6 +1,7 @@
 # app-ads.txt for the apps of Vyaznikov Evgeniy (developer website https://psssum.github.io/)
 # Updated 22.10.2026: Yandex Advertising Network (Crown vs Horde) + Appodeal list of 31.03.2026
 # (AdMob and Meta template lines removed: not used)
+# Updated 29.10.2026: + AppLovin, Moloco, Rhebus and Unruly lines from Appodeal's current list
 
 # Yandex Advertising Network (Crown vs Horde)
 e-planning.net, 2f3a04630ba9ba3f, RESELLER, c1ba615865ed87b2
@@ -178,6 +179,11 @@ rubiconproject.com, 27714, RESELLER, 0bfd66d529a55807
 #Updated 31.03.2026
 #Appodeal
 appodeal.com, 16352, DIRECT
+# Added 29.10.2026 from Appodeal's current list (Idle Supermarket Simulator 3D: AppLovin is in its build)
+applovin.com, 12211523f96c3b46a9fe1ec25f8db6ac, DIRECT
+moloco.com, rC98z4bTVxQyD4nc, DIRECT
+rhebus.works, 9019999555, RESELLER
+video.unrulymedia.com, 630415254, RESELLER
 #BidMachine
 bidmachine.io,1,DIRECT
 bidmachine.io,466,DIRECT
